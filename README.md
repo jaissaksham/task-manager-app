@@ -81,4 +81,4 @@ npm run dev
 Feel free to fork this project and submit pull requests for any features or bug fixes!
 
 ---
-Built with ❤️ by Antigravity
+
